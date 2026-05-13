@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MobileTranspose</string>
+    <string name="semitones">halve tonen</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="status_idle">Klaar om te starten</string>
+    <string name="status_running">Actief — audio wordt getransponeerd</string>
+    <string name="status_error">Fout: controleer permissies</string>
+    <string name="notification_channel">Transpose actief</string>
+    <string name="notification_title">MobileTranspose</string>
+    <string name="notification_text">Audio wordt getransponeerd</string>
+</resources>
